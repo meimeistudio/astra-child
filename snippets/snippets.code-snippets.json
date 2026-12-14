@@ -1,0 +1,61 @@
+{
+  "generator": "Code Snippets",
+  "date_created": "2026-12-14 08:26",
+  "snippets": [
+    {
+      "id": 1,
+      "name": "將上傳檔案的檔案名稱變更為全部小寫字元",
+      "desc": "將上傳的圖片及檔案的檔案名稱變更為小寫字元。\n\n這是範例程式碼片段，隨時都可以使用、編輯或移除它。",
+      "code": "add_filter( 'sanitize_file_name', 'mb_strtolower' );",
+      "tags": [
+        "sample",
+        "media"
+      ],
+      "modified": "2026-12-10T15:14:56+00:00"
+    },
+    {
+      "id": 2,
+      "name": "停用工具列",
+      "desc": "停用除了網站管理員外全部使用者的 WordPress 工具列。\n\n這是範例程式碼片段，隨時都可以使用、編輯或移除它。",
+      "code": "add_action( 'wp', function () {\n\tif ( ! current_user_can( 'manage_options' ) ) {\n\t\tshow_admin_bar( false );\n\t}\n} );",
+      "tags": [
+        "sample",
+        "admin-bar"
+      ],
+      "scope": "front-end",
+      "modified": "2026-12-10T15:14:56+00:00"
+    },
+    {
+      "id": 3,
+      "name": "允許表情文字轉換",
+      "desc": "在網站中的幾個小地方允許表情文字轉換成表情符號圖片。\n\n這是範例程式碼片段，隨時都可以使用、編輯或移除它。",
+      "code": "add_filter( 'widget_text', 'convert_smilies' );\nadd_filter( 'the_title', 'convert_smilies' );\nadd_filter( 'wp_title', 'convert_smilies' );\nadd_filter( 'get_bloginfo', 'convert_smilies' );",
+      "tags": [
+        "sample"
+      ],
+      "modified": "2026-12-10T15:14:56+00:00"
+    },
+    {
+      "id": 4,
+      "name": "目前年份",
+      "desc": "在文章或頁面中使用這個短代碼便能插入目前年份。\n\n這是範例程式碼片段，隨時都可以使用、編輯或移除它。",
+      "code": "<?php echo date( 'Y' ); ?>",
+      "tags": [
+        "sample",
+        "dates"
+      ],
+      "scope": "content",
+      "run_php": true,
+      "modified": "2026-12-10T15:14:56+00:00"
+    },
+    {
+      "id": 5,
+      "name": "測試片段",
+      "code": "add_action( 'wp_footer', function () {\n    echo '<p style=\"text-align:center\">Hello from PHP</p>';\n} );",
+      "scope": "front-end",
+      "active": true,
+      "modified": "2026-12-10T15:18:43+00:00",
+      "last_active": 1796915967
+    }
+  ]
+}
